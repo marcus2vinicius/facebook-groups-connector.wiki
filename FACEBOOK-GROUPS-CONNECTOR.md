@@ -25,3 +25,5 @@ móveis. Desta forma espera-se com os dados coletados deduzir informações impl
 desempenho dos estudantes, avaliação de comportamento, descoberta de formas de
 aprendizagem dentre outros.
 Palavras-chave: xAPI, Facebook, SmartLAK, Big Data, Learning Analytics.
+
+![Diagram](https://github.com/marcus2vinicius/facebook-groups-connector/blob/master/documentation/diagram.png)
