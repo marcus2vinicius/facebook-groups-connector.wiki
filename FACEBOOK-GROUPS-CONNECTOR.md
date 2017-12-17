@@ -1,3 +1,5 @@
+**FACEBOOK GROUPS CONNECTOR: FERRAMENTA PARA EXTRAÇÃO DE EXPERIÊNCIAS DE APRENDIZAGEM DE GRUPOS DO FACEBOOK**
+
 Redes sociais como o Facebook tendem cada vez mais fazer parte do cotidiano das pessoas,
 em especial dos estudantes ao passo que cresce a importância de transformá-las em ambientes
 educacionais, já que estas não foram projetadas para esta finalidade. Há algumas iniciativas
